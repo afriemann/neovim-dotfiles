@@ -6,10 +6,6 @@ return {
     opts = {
       flavour = "mocha",
       integrations = {
-        fidget = true,
-        illuminate = true,
-        navic = { enabled = true, custom_bg = "lualine" },
-        neotest = true,
         noice = true,
         semantic_tokens = true,
         native_lsp = {
