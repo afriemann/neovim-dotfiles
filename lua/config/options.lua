@@ -6,6 +6,7 @@ vim.g.loaded_perl_provider = 0
 vim.g.loaded_ruby_provider = 0
 
 vim.opt.title = true
+vim.opt.winborder = "rounded"
 vim.opt.scrolloff = 8
 vim.opt.confirm = true
 vim.opt.splitkeep = "screen"
