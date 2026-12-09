@@ -15,9 +15,10 @@ return {
         break_line = { enabled = true, after = 80 },
       },
     },
-    init = function()
-      vim.diagnostic.config({ virtual_text = false })
-    end,
+  },
+  {
+    "neovim/nvim-lspconfig",
+    opts = { diagnostics = { virtual_text = false } },
   },
   {
     "sphamba/smear-cursor.nvim",
