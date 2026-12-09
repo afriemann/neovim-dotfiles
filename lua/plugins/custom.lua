@@ -1,6 +1,6 @@
 return {
-  { "Bekaboo/deadcolumn.nvim" },
-  { "taybart/b64.nvim" },
+  { "Bekaboo/deadcolumn.nvim", event = "BufReadPost" },
+  { "taybart/b64.nvim", cmd = { "B64Encode", "B64Decode" } },
   { "nicwest/vim-camelsnek" },
   {
     "zeioth/garbage-day.nvim",
