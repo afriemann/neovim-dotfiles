@@ -1,4 +1,7 @@
-# 💤 LazyVim
+# Neovim config
 
-A starter template for [LazyVim](https://github.com/LazyVim/LazyVim).
-Refer to the [documentation](https://lazyvim.github.io/installation) to get started.
+[LazyVim](https://lazyvim.github.io) based setup.
+
+- Extras are managed in `lazyvim.json` (`:LazyExtras`).
+- Plugin overrides live in `lua/plugins/`, core settings in `lua/config/`.
+- Theme: catppuccin mocha. Completion: blink.cmp with Copilot and sidekick NES.
